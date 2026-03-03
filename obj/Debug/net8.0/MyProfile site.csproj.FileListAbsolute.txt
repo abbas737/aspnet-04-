@@ -1,0 +1,30 @@
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\bin\Debug\net8.0\appsettings.json
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\bin\Debug\net8.0\MyProfile site.staticwebassets.runtime.json
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\bin\Debug\net8.0\MyProfile site.exe
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\bin\Debug\net8.0\MyProfile site.deps.json
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\bin\Debug\net8.0\MyProfile site.runtimeconfig.json
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\bin\Debug\net8.0\MyProfile site.dll
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\bin\Debug\net8.0\MyProfile site.pdb
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\MyProfile site.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\MyProfile site.AssemblyInfoInputs.cache
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\MyProfile site.AssemblyInfo.cs
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\MyProfile site.csproj.CoreCompileInputs.cache
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\MyProfile site.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\MyProfile site.RazorAssemblyInfo.cache
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\MyProfile site.RazorAssemblyInfo.cs
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\staticwebassets\msbuild.MyProfile site.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\staticwebassets\msbuild.build.MyProfile site.props
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MyProfile site.props
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MyProfile site.props
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\scopedcss\bundle\MyProfile site.styles.css
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\scopedcss\projectbundle\MyProfile site.bundle.scp.css
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\MyProfile site.dll
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\refint\MyProfile site.dll
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\MyProfile site.pdb
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\MyProfile site.genruntimeconfig.cache
+C:\Users\vuqar\source\repos\APS.NET 01\MyProfile site\obj\Debug\net8.0\ref\MyProfile site.dll
